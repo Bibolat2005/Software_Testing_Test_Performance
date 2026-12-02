@@ -1,0 +1,24 @@
+{
+  "system": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "python": "3.14.7",
+  "cpu_count": 12,
+  "locust_version": "locust 2.47.0 from C:\\Users\\1\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\locust (Python 3.14.7)",
+  "host": "127.0.0.1 (target and load generator on same machine)",
+  "workers": 5,
+  "operations": {
+    "GET /items": "70%, 50 ms simulated work",
+    "GET /items/[id]": "30%, 100 ms simulated work"
+  },
+  "data_volume": "Two fixed endpoints, no database, JSON response < 100 bytes",
+  "think_time": "uniform 0.5\u20131.5 s between tasks",
+  "load_levels": [
+    20,
+    80,
+    150,
+    200
+  ],
+  "duration_each": "30s",
+  "spawn_rate_users_per_second": 25,
+  "test_date_local": "2026-12-02 15:04:49 \u041a\u044b\u0437\u044b\u043b\u043e\u0440\u0434\u0430 (\u0437\u0438\u043c\u0430)"
+}
